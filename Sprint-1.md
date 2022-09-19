@@ -1,5 +1,5 @@
 # Documentation
-[Phase 1 ](https://docs.google.com/document/d/1uj-Vot-5ermKZCmlcfEkmPnVGYKxUPI9qKY6h1QdCfA/edit?usp=sharing)
+[Phase 1 ](https://docs.google.com/document/d/1iRdYN4YbhI3iRAz8-zxNAMS6gMwm1CG6/edit?usp=sharing&ouid=103361666968574468916&rtpof=true&sd=true)
 
 # Meeting 1 - Sep 18th, 2022 `8:00 - 9:20 PM`
 ## Attendees
