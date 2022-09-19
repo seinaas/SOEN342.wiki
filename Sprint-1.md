@@ -1,3 +1,6 @@
+# Documentation
+[Phase 1 ](https://docs.google.com/document/d/1uj-Vot-5ermKZCmlcfEkmPnVGYKxUPI9qKY6h1QdCfA/edit?usp=sharing)
+
 # Meeting 1 - Sep 18th, 2022 `8:00 - 9:20 PM`
 ## Attendees
 * Adam
