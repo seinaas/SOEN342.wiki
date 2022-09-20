@@ -21,3 +21,9 @@
 ## Actions
 * The team's name is **"Something Clever"**
 * Tasks were divided for Phase I
+
+|Task | Responsibile |
+| --- | --- |
+| Abstract | Luca |
+| Market Analysis | Samy, William, Mohammad, Chloe, Adam, Maria |
+| E-Academy Presentation | Kevin, Siena |
