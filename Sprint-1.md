@@ -26,4 +26,4 @@
 | --- | --- |
 | Abstract | Luca |
 | Market Analysis | Samy, William, Mohammad, Chloe, Adam, Maria |
-| E-Academy Presentation | Kevin, Siena |
+| E-Academy Presentation | Kevin, Seina |
