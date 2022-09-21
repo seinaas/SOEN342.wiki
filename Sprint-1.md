@@ -14,15 +14,22 @@
 
 ## Meeting Notes
 * Team Introduction
-* Review of various e-academy websites (UI design, core features, information display)
-* Discussion on possible features to be implemented (repertoire of our own tutors with a subscription model, multiple services provided by the tutor such as basic teaching, homework review, practice tests; statistics for progression with experience points, badges, icons, avatars, and medals; tutors would have special permissions for awarding students, opening lessons; students may choose a subject, decide to start a lesson, find a tutor and then schedule a call)
+* Reviewed various e-academy websites (UI design, core features, information display)
 * Brainstorming for team names
+* Discussed possible features to be implemented:
+    * Curated list of tutors with a subscription model instead of freelance services.
+    * Multiple services based on subscription tier such as basic teaching, homework review, practice tests, etc.
+    * Progression system to keep user interest with experience points, badges, icons, avatars, etc. As well as stats to track progress. (Similar to [ClassCraft](https://www.classcraft.com/))
+    * Tutors will have special permissions for awarding students, creating challenges and quizzes, opening lessons, etc.
+    * Students may choose a subject, decide to start a lesson, find a tutor, then schedule a call.
+    * Students will have the option to book another session with the same tutor.
+    * Opt-in recording feature for reviewing sessions.
 
 ## Actions
 * The team's name is **"Something Clever"**
 * Tasks were divided for Phase I
 
-|Task | Responsibile |
+|Task | Responsible |
 | --- | --- |
 | Abstract | Luca |
 | Market Analysis | Samy, William, Mohammad, Chloe, Adam, Maria |
