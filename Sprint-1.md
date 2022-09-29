@@ -34,3 +34,14 @@
 | Abstract | Luca |
 | Market Analysis | Samy, William, Mohammad, Chloe, Adam, Maria |
 | E-Academy Presentation | Kevin, Seina |
+
+# Meeting 2 - Sep 28th, 2022 `1:00 - 2:30 PM`
+## Attendees
+* Kevin
+* Seina
+
+## Meeting Notes
+* Discussed features for the e-academy platform
+
+## Actions
+* Completed part 2 of the phase 1 submission
