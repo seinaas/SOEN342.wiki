@@ -44,4 +44,5 @@
 * Discussed features for the e-academy platform
 
 ## Actions
-* Completed part 2 of the phase 1 submission
+* Added the user-specific features, as well as the application features to the Phase 1 submission document
+* Wrote the project value section
