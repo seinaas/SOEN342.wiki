@@ -27,7 +27,7 @@
 * For the use case diagrams, are we expected to design a few diagrams for specifically chosen functionalities (and if so, how many diagrams should we design?), or are we expected to make a use case diagram for each functionality defined?
 
 ## Actions
-* Tasks were divided for Phase II. These are tentative as we await the response of the TA or the prof regarding certain points
+* Tasks were divided for Phase II. These are tentative as we await the response of the TA or the instructor regarding certain points.
 
 |Task | Responsible |
 | --- | --- |
