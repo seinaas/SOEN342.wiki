@@ -19,7 +19,7 @@
 * Discussion on possible domain specific and process-related risks
 * Confusion on how to define user environment and user needs, assumptions, requirements, and use case diagrams
 
-## Questions to be asked
+## Questions
 * What is meant by a task cycle? Is the user environment defined in terms of development or do you want a more generic definition of it?
 * Are we expected to prioritize the needs of the user? There is mention of ranking in this section, but it is quite vague. Also, are these needs more software oriented or are they more high-level, environment-based?
 * There is confusion as to how to define assumptions for an academic software, since it is not bound by physical laws. Should we orient these assumptions towards servers and compatibility between systems?
