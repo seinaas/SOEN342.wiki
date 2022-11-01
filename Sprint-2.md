@@ -1,5 +1,5 @@
 # Documentation
-[Phase 2](https://docs.google.com/document/d/1d_uCpkAhYxZmuD0MqjGyTphG7D3BhPhQksmXTRfkJyA/edit?usp=sharing)
+[Phase 2 Vision Document](https://docs.google.com/document/d/1d_uCpkAhYxZmuD0MqjGyTphG7D3BhPhQksmXTRfkJyA/edit?usp=sharing)
 
 # Meeting 3 - Oct 20th, 2022 `8:00 - 9:00 PM`
 ## Attendees
